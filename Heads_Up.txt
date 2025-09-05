@@ -1,0 +1,75 @@
+1) What is your testing strategy?
+
+I am using Python with selenium (Pytest Framework, Page Object Model), data driven framework for getting date from Excel file.
+
+Information about the test automation framework (libraries used etc.)
+
+Logging and report generation using 
+
+1) pytest -html -------->Report generation
+
+2) pytest -xdist -------->parallel test execution
+
+3)Open pyxl -------->Excel file
+
+
+
+
+2) Explanation about how to run tests in your framework.
+
+
+pytest -s -v --html reports/reports.html .\test_cases\test_category_selection.py
+
+tests\ Directory containing your test scripts.
+--html Generates a readable HTML report.
+You can also use markers like  or  to run specific tests
+
+ CI/CD Integration
+* Plug into Jenkins using pytest as the build step.
+* Use Allure or HTMLTestRunner for reporting.
+*- Add pytest.ini for config and markers
+
+
+3) Which test design techniques did you use?
+
+Equivalence Partitioning : Validates input ranges (e.g., year filters, rating dropdowns)
+
+Boundary Value Analysis : Tests edge cases like year 1900 and 2024.
+
+State Transition Testing : Useful for filter toggles and tab navigation.
+
+Decision Table Testing : Applied when multiple filters interact (genre + rating + year).
+
+Error Guessing : Anticipates UI glitches (e.g., missing posters, broken search).
+
+
+
+4) What patterns did you use while coding?
+
+Page Object Model (POM)  = Encapsulates UI logic, improves maintainability.
+ 
+DRY (Don’t Repeat Yourself)= Reusable locators, fixtures, and helper methods
+
+Fixture Injection = PyTest fixtures for setup/teardown and driver management
+
+Custom Matchers = For asserting UI states and validating dynamic content.
+
+Modularization = Separate layers for tests, pages, locators, and utilities.
+
+
+
+5)Which defects did you find?
+
+UI Rendering Issues : Movie posters not loading or overlapping text.
+
+Broken Search Logic : Typing “Test” returns unrelated results or no results.
+
+Filter Malfunction : Applying rating + year filter shows movies outside the range
+
+Navigation Bugs : Clicking “Top Rated” doesn’t update the movie list.
+
+Accessibility Gaps : Missing alt text, keyboard navigation issues
+
+Performance Bottlenecks : Page load time spikes when filters are applied
+
+

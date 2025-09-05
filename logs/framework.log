@@ -1,0 +1,186 @@
+2025-09-05 06:49:43:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 06:50:03:INFO:*************Home page opened**************
+2025-09-05 06:50:03:INFO:Excel Row Count: 7
+2025-09-05 06:51:05:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 06:51:25:INFO:*************Home page opened**************
+2025-09-05 06:51:25:INFO:Excel Row Count: 7
+2025-09-05 06:51:25:INFO:******Category choose done******
+2025-09-05 06:51:25:INFO:Case data driven test is passed
+2025-09-05 06:51:25:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 06:51:25:INFO:******Category choose done******
+2025-09-05 06:51:25:INFO:Case data driven test is passed
+2025-09-05 06:51:25:INFO:******Category choose done******
+2025-09-05 06:51:25:INFO:Case data driven test is passed
+2025-09-05 06:51:25:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 06:53:38:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 06:54:02:INFO:*************Home page opened**************
+2025-09-05 06:54:02:INFO:Excel Row Count: 7
+2025-09-05 06:54:02:INFO:******Category choose done******
+2025-09-05 06:54:02:INFO:Case data driven test is passed
+2025-09-05 06:54:02:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 06:54:02:INFO:******Category choose done******
+2025-09-05 06:54:02:INFO:Case data driven test is passed
+2025-09-05 06:54:02:INFO:******Category choose done******
+2025-09-05 06:54:02:INFO:Case data driven test is passed
+2025-09-05 06:54:02:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 06:54:02:INFO:******Category choose done******
+2025-09-05 06:54:02:INFO:Case data driven test is passed
+2025-09-05 06:54:02:ERROR:Row 8 - category_name  is empty. Skipping row.
+2025-09-05 06:54:03:ERROR:Row 9 - category_name  is empty. Skipping row.
+2025-09-05 06:54:03:ERROR:Row 10 - category_name  is empty. Skipping row.
+2025-09-05 06:54:03:ERROR:Row 11 - category_name  is empty. Skipping row.
+2025-09-05 06:54:03:ERROR:Row 12 - category_name  is empty. Skipping row.
+2025-09-05 06:54:03:ERROR:Row 13 - category_name  is empty. Skipping row.
+2025-09-05 06:54:03:ERROR:Row 14 - category_name  is empty. Skipping row.
+2025-09-05 06:54:03:ERROR:Row 15 - category_name  is empty. Skipping row.
+2025-09-05 06:55:22:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 06:55:42:INFO:*************Home page opened**************
+2025-09-05 06:55:42:INFO:Excel Row Count: 7
+2025-09-05 06:55:42:INFO:******Category choose done******
+2025-09-05 06:55:42:INFO:Case data driven test is passed
+2025-09-05 06:55:42:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 06:55:42:INFO:******Category choose done******
+2025-09-05 06:55:42:INFO:Case data driven test is passed
+2025-09-05 06:55:42:INFO:******Category choose done******
+2025-09-05 06:55:42:INFO:Case data driven test is passed
+2025-09-05 06:55:42:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 06:55:43:INFO:******Category choose done******
+2025-09-05 06:55:43:INFO:Case data driven test is passed
+2025-09-05 06:55:43:ERROR:Row 8 - category_name  is empty. Skipping row.
+2025-09-05 06:55:43:ERROR:Row 9 - category_name  is empty. Skipping row.
+2025-09-05 06:55:43:ERROR:Row 10 - category_name  is empty. Skipping row.
+2025-09-05 06:55:43:ERROR:Row 11 - category_name  is empty. Skipping row.
+2025-09-05 06:59:19:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 06:59:47:INFO:*************Home page opened**************
+2025-09-05 06:59:47:INFO:Excel Row Count: 7
+2025-09-05 06:59:47:INFO:******Category choose done******
+2025-09-05 07:00:25:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 07:00:48:INFO:*************Home page opened**************
+2025-09-05 07:00:48:INFO:Excel Row Count: 7
+2025-09-05 07:00:48:INFO:******Category choose done******
+2025-09-05 07:00:48:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 07:00:48:INFO:******Category choose done******
+2025-09-05 07:00:48:INFO:******Category choose done******
+2025-09-05 07:00:48:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 07:00:48:INFO:******Category choose done******
+2025-09-05 07:00:48:ERROR:Row 8 - category_name  is empty. Skipping row.
+2025-09-05 07:00:48:ERROR:Row 9 - category_name  is empty. Skipping row.
+2025-09-05 07:00:48:ERROR:Row 10 - category_name  is empty. Skipping row.
+2025-09-05 07:00:48:ERROR:Row 11 - category_name  is empty. Skipping row.
+2025-09-05 07:02:50:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 07:03:17:INFO:*************Home page opened**************
+2025-09-05 07:03:17:INFO:Excel Row Count: 7
+2025-09-05 07:03:17:INFO:******Category choose done******
+2025-09-05 07:03:17:INFO:Category selection test is passed
+2025-09-05 07:03:17:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 07:03:17:INFO:******Category choose done******
+2025-09-05 07:03:17:INFO:Category selection test is passed
+2025-09-05 07:03:17:INFO:******Category choose done******
+2025-09-05 07:03:17:INFO:Category selection test is passed
+2025-09-05 07:03:17:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 07:03:18:INFO:******Category choose done******
+2025-09-05 07:03:18:INFO:Category selection test is passed
+2025-09-05 07:03:18:ERROR:Row 8 - category_name  is empty. Skipping row.
+2025-09-05 07:03:18:ERROR:Row 9 - category_name  is empty. Skipping row.
+2025-09-05 07:03:18:ERROR:Row 10 - category_name  is empty. Skipping row.
+2025-09-05 07:03:18:ERROR:Row 11 - category_name  is empty. Skipping row.
+2025-09-05 07:03:46:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 07:04:07:INFO:*************Home page opened**************
+2025-09-05 07:04:07:INFO:Excel Row Count: 7
+2025-09-05 07:04:07:INFO:******Category choose done******
+2025-09-05 07:04:07:INFO:Category selection test is passed
+2025-09-05 07:04:07:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 07:04:08:INFO:******Category choose done******
+2025-09-05 07:04:08:INFO:Category selection test is passed
+2025-09-05 07:04:08:INFO:******Category choose done******
+2025-09-05 07:04:08:INFO:Category selection test is passed
+2025-09-05 07:04:08:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 07:04:08:INFO:******Category choose done******
+2025-09-05 07:04:08:INFO:Category selection test is passed
+2025-09-05 07:04:08:ERROR:Row 8 - category_name  is empty. Skipping row.
+2025-09-05 07:31:32:INFO:*******************Test_02_Movie_selection_Started*********************
+2025-09-05 07:31:58:INFO:*************Home page opened**************
+2025-09-05 07:31:58:INFO:Excel Row Count: 7
+2025-09-05 07:32:09:INFO:******Category choose done******
+2025-09-05 07:32:09:INFO:Category selection test is passed
+2025-09-05 07:32:09:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 07:32:19:INFO:******Category choose done******
+2025-09-05 07:32:19:INFO:Category selection test is passed
+2025-09-05 07:32:29:INFO:******Category choose done******
+2025-09-05 07:32:29:INFO:Category selection test is passed
+2025-09-05 07:32:29:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 07:32:39:INFO:******Category choose done******
+2025-09-05 07:32:39:INFO:Category selection test is passed
+2025-09-05 07:32:39:ERROR:Row 8 - category_name  is empty. Skipping row.
+2025-09-05 07:39:18:INFO:*******************Test_02_Movie_selection_Started*********************
+2025-09-05 07:39:38:INFO:*************Home page opened**************
+2025-09-05 07:39:38:INFO:Excel Row Count: 7
+2025-09-05 07:39:39:INFO:******Movie search done******
+2025-09-05 07:39:39:INFO:Category selection test is passed
+2025-09-05 07:39:39:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 07:39:39:INFO:******Movie search done******
+2025-09-05 07:39:39:INFO:Category selection test is passed
+2025-09-05 07:39:40:INFO:******Movie search done******
+2025-09-05 07:39:40:INFO:Category selection test is passed
+2025-09-05 07:39:40:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 07:39:40:INFO:******Movie search done******
+2025-09-05 07:39:40:INFO:Category selection test is passed
+2025-09-05 07:39:40:ERROR:Row 8 - category_name  is empty. Skipping row.
+2025-09-05 07:50:00:INFO:*******************Test_02_Movie_selection_Started*********************
+2025-09-05 07:50:27:INFO:*************Home page opened**************
+2025-09-05 07:50:27:INFO:Excel Row Count: 7
+2025-09-05 07:50:27:INFO:******Movie search done******
+2025-09-05 07:50:27:INFO:****** Found result: War of the Worlds ******
+2025-09-05 07:54:54:INFO:*******************Test_02_Movie_selection_Started*********************
+2025-09-05 07:55:24:INFO:*************Home page opened**************
+2025-09-05 07:55:24:INFO:Excel Row Count: 7
+2025-09-05 07:55:25:INFO:******Movie search done******
+2025-09-05 07:55:25:INFO:****** Found result: War of the Worlds ******
+2025-09-05 07:56:12:INFO:*******************Test_02_Movie_selection_Started*********************
+2025-09-05 07:56:34:INFO:*************Home page opened**************
+2025-09-05 07:56:34:INFO:Excel Row Count: 7
+2025-09-05 07:56:34:INFO:******Movie search done******
+2025-09-05 07:56:34:INFO:****** Found result: War of the Worlds ******
+2025-09-05 07:57:42:INFO:*******************Test_02_Movie_selection_Started*********************
+2025-09-05 07:58:03:INFO:*************Home page opened**************
+2025-09-05 07:58:03:INFO:Excel Row Count: 7
+2025-09-05 07:58:03:INFO:******Movie search done******
+2025-09-05 07:58:03:INFO:****** Found result: War of the Worlds ******
+2025-09-05 07:59:35:INFO:*******************Test_02_Movie_selection_Started*********************
+2025-09-05 08:00:04:INFO:*************Home page opened**************
+2025-09-05 08:00:04:INFO:Excel Row Count: 7
+2025-09-05 08:00:05:INFO:******Movie search done******
+2025-09-05 08:00:05:INFO:****** Found result: War of the Worlds ******
+2025-09-05 10:30:57:INFO:*******************Test_02_Movie_selection_Started*********************
+2025-09-05 10:31:18:INFO:*************Home page opened**************
+2025-09-05 10:31:18:INFO:Excel Row Count: 7
+2025-09-05 10:31:18:INFO:******Movie search done******
+2025-09-05 10:31:18:INFO:****** Found result: War of the Worlds ******
+2025-09-05 10:34:33:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 10:34:49:INFO:*************Home page opened**************
+2025-09-05 10:34:49:INFO:Excel Row Count: 7
+2025-09-05 10:34:49:INFO:******Category choose done******
+2025-09-05 10:34:49:INFO:Category selection test is passed
+2025-09-05 10:34:49:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 10:34:49:INFO:******Category choose done******
+2025-09-05 10:34:49:INFO:Category selection test is passed
+2025-09-05 10:34:49:INFO:******Category choose done******
+2025-09-05 10:34:49:INFO:Category selection test is passed
+2025-09-05 10:34:49:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 10:34:49:INFO:******Category choose done******
+2025-09-05 10:34:49:INFO:Category selection test is passed
+2025-09-05 10:34:49:ERROR:Row 8 - category_name  is empty. Skipping row.
+2025-09-05 13:17:33:INFO:*******************Test_01_category_choose_Started*********************
+2025-09-05 13:18:03:INFO:*************Home page opened**************
+2025-09-05 13:18:03:INFO:Excel Row Count: 7
+2025-09-05 13:18:04:INFO:******Category choose done******
+2025-09-05 13:18:04:INFO:Category selection test is passed
+2025-09-05 13:18:04:ERROR:Row 3 - category_name  is empty. Skipping row.
+2025-09-05 13:18:04:INFO:******Category choose done******
+2025-09-05 13:18:04:INFO:Category selection test is passed
+2025-09-05 13:18:04:INFO:******Category choose done******
+2025-09-05 13:18:04:INFO:Category selection test is passed
+2025-09-05 13:18:04:ERROR:Row 6 - category_name  is empty. Skipping row.
+2025-09-05 13:18:05:INFO:******Category choose done******
+2025-09-05 13:18:05:INFO:Category selection test is passed
+2025-09-05 13:18:05:ERROR:Row 8 - category_name  is empty. Skipping row.
